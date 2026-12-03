@@ -34,7 +34,8 @@ h1 {
 
 .ds-vuong, .ds-tron{
   margin: 0 0;
-  padding-left: 20px;
+  list-style-position: inside;
+  padding-left: 0;
   line-height: 1.9;
 }
 
