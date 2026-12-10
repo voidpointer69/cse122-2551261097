@@ -1,5 +1,11 @@
+:root {
+  --primary-color: #c2185b;
+  --pink-bg: #ffc0cb;
+  --link-color: #0000ee;
+}
+
 h1 {
-  color: #c2185b;
+  color: var(--primary-color);
   font-size: 26px;
   text-align: center;
   margin: 0 0 22px;
@@ -28,7 +34,7 @@ h1 {
 
 .nhan-muc {
   display: inline-block;
-  background-color: #ffc0cb;
+  background-color: var(--pink-bg);
   color: black;
   font-weight: bold;
   padding: 4px 10px;
@@ -52,7 +58,7 @@ h1 {
 }
 
 .copyright {
-  color: #0000ee;
+  color: var(--link-color);
   text-decoration: underline;
   text-align: center;
 }
