@@ -20,6 +20,11 @@
   margin: 16px 0;
 }
 
+.anh-banner:hover{
+  transform: scale(1.02);
+  transition: transform 0.3s ease;
+}
+
 p{
   text-align: justify;
   padding: 10px 10px;
