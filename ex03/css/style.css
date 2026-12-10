@@ -27,12 +27,12 @@ h1 {
   border-radius: 6px;
 }
 
-.than-bai{
+.than-bai {
   text-align: justify;
 }
 
 .than-bai::first-letter {
-  display: #0b3d5c;
+  color: #0b3d5c;
   font-size: 3rem;
   font-weight: bold;
   float: left;
@@ -46,7 +46,10 @@ h1 {
   object-fit: cover;
   border-radius: 4px;
   margin: 0 0 14px 18px;
-  @media (min-width: 576px) {
+}
+
+@media (min-width: 576px) {
+  .anh-noi {
     float: right;
   }
 }
