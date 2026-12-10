@@ -1,12 +1,19 @@
+:root {
+  --primary: #1565c0;
+  --accent: #c62828;
+}
+
 .tieu-de {
   text-align: center;
   font-size: 26px;
+
   &,
-  & > span {
+  &>span {
     text-transform: uppercase;
-    color: #1565c0;
+    color: var(--primary);
   }
-  & > span {
+
+  &>span {
     font-size: 0.7em;
     display: block;
   }
@@ -20,18 +27,18 @@
   margin: 16px 0;
 }
 
-.anh-banner:hover{
+.anh-banner:hover {
   transform: scale(1.02);
   transition: transform 0.3s ease;
 }
 
-p{
+p {
   text-align: justify;
   padding: 10px 10px;
 }
 
 p::first-letter {
-  color: #c62828;
+  color: var(--accent);
   font-size: 3rem;
   font-weight: bold;
   float: left;
