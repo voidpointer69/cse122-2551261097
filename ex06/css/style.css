@@ -27,6 +27,12 @@ h1 {
   gap: 24px;
 }
 
+@media (max-width: 768px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+}
+
 .anh-bat {
   width: 100%;
   height: auto;
