@@ -1,14 +1,22 @@
-body {
-  background-color: #faf3e0;
+:root {
+  --bg: #faf3e0;
+  --primary: #e65100;
+  --row-even: #fdf8ef;
+  --row-odd: #FFFFFF;
+  --line: #e0d6c2;
 }
 
-article{
+body {
+  background-color: var(--bg);
+}
+
+article {
   padding-right: 10px;
   padding-left: 10px;
 }
 
 h1 {
-  color: #e65100;
+  color: var(--primary);
   font-size: 26px;
   text-align: center;
 }
@@ -31,27 +39,28 @@ table {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
-tr > th {
+tr>th {
   background-color: #e65100;
   color: #ffffff;
 }
 
-tr > td:nth-child(1) {
+tr>td:nth-child(1) {
   text-align: center;
   width: 60px;
 }
 
-tr > td:nth-child(2),
-tr > th:nth-child(2) {
+tr>td:nth-child(2),
+tr>th:nth-child(2) {
   text-align: left;
   padding: 9px 12px;
 }
 
 tr:nth-child(even) {
-  background-color: #fdf8ef;
-  border-top:1px solid #E0D6C2; 
-  border-bottom:1px solid #E0D6C2; 
+  background-color: var(--row-even);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid #E0D6C2;
 }
+
 tr:nth-child(odd) {
-  background-color: #FFFFFF;
+  background-color: var(--row-odd);
 }
