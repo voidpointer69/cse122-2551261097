@@ -1,4 +1,4 @@
-body{
+body {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -10,7 +10,13 @@ body{
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
 
-.than-trang{
+@media (max-width: 768px) {
+  .khung-km {
+    width: auto;
+  }
+}
+
+.than-trang {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
 }
@@ -30,12 +36,13 @@ header {
   text-align: center;
 }
 
-h2{
+h2 {
   color: #C8102E;
   font-size: 20px;
-  & > span{
-    all: initial;
-  }
+}
+
+h2>span {
+  all: initial;
 }
 
 ul {
@@ -44,17 +51,18 @@ ul {
   padding-left: 16px;
 }
 
-.cot-trai > img{
+.cot-trai>img {
   float: right;
   max-width: 200px;
   height: auto;
 }
 
-.cot-trai, .cot-phai{
+.cot-trai,
+.cot-phai {
   padding: 16px;
 }
 
-.divider{
+.divider {
   width: 100%;
   height: auto;
   background-color: #C8102E;
