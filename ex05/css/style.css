@@ -11,13 +11,16 @@ h1 {
   gap: 24px;
   justify-content: center;
   align-items: center;
-  @media (max-width: 576px)
-  {
-    grid-template-columns: 1fr;
-  }
 }
 
-.anh-hoa{
+@media (max-width: 576px) {
+  .bo-cuc-2-cot {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+.anh-hoa {
   max-width: 100%;
   height: auto;
   object-fit: cover;
@@ -32,7 +35,8 @@ h1 {
   font-size: 16px;
 }
 
-.ds-vuong, .ds-tron{
+.ds-vuong,
+.ds-tron {
   margin: 0 0;
   list-style-position: inside;
   padding-left: 0;
