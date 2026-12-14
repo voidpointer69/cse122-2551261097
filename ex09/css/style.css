@@ -6,12 +6,13 @@ body{
   min-height: 100dvh;
 }
 .the-cv {
+  margin-top: 30px;
   width: 860px;
   border-radius: 12px;
-  border: 1px solid grey;
   display: grid;
   grid-template-columns: 280px 1fr;
   overflow: hidden;
+  box-shadow: 0 0 30px rgba(100, 100, 100, 0.5);
 }
 
 .cot-trai {
@@ -51,12 +52,16 @@ body{
 }
 
 .cot-phai{
-  padding-left: 30px;
+  padding: 20px 30px;
 }
 
 .cot-phai h3 {
   color: #1565C0;
   border-bottom: solid #e3ebf5;
+}
+
+p {
+  line-height: 2;
 }
 
 p > span{
