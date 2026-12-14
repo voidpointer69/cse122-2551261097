@@ -58,15 +58,24 @@ body{
 .cot-phai h3 {
   color: #1565C0;
   border-bottom: solid #e3ebf5;
+  margin: 0 0;
 }
 
 p {
   line-height: 2;
+  margin: 10px 0;
 }
 
-p > span{
+.skills, .connections{
+  list-style-type: none;
+  display: flex;
+  gap: 5px;
+  padding: 0;
+}
+
+.skills > li{
   border-radius: 999px;
-  padding: 5px 10px;
+  padding: 5px 15px;
   background-color: rgba(50, 164, 255, 20%);
 }
 
