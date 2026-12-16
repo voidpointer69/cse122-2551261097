@@ -9,9 +9,9 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <main>
-      <article class="the-form">
-        <header>
+    <main aria-label="Liên hệ khách hàng">
+      <article class="the-form" aria-label="Biểu mẫu liên hệ">
+        <header aria-label="Giới thiệu biểu mẫu">
           <h1>Liên hệ với chúng tôi</h1>
           <p>
             Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24
@@ -19,7 +19,7 @@
           </p>
         </header>
 
-        <form action="#" method="post">
+        <form action="#" method="post" aria-label="Thông tin liên hệ">
           <div class="dong-2-cot">
             <div class="truong">
               <label for="ho-ten">Họ và tên</label>
@@ -30,6 +30,7 @@
                 value="Nguyễn Văn An"
                 autocomplete="name"
                 required
+                aria-label="Họ và tên"
               />
             </div>
             <div class="truong">
@@ -41,6 +42,7 @@
                 value="an.nv@tlu.edu.vn"
                 autocomplete="email"
                 required
+                aria-label="Email"
               />
             </div>
           </div>
@@ -55,11 +57,12 @@
                 value="0987 654 321"
                 autocomplete="tel"
                 required
+                aria-label="Số điện thoại"
               />
             </div>
             <div class="truong">
               <label for="chu-de">Chủ đề</label>
-              <select id="chu-de" name="chu-de">
+              <select id="chu-de" name="chu-de" aria-label="Chủ đề">
                 <option value="khoa-hoc">Hỏi về khoá học</option>
                 <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
                 <option value="khac">Khác</option>
@@ -69,17 +72,17 @@
 
           <div class="truong">
             <label for="noi-dung">Nội dung</label>
-            <textarea id="noi-dung" name="noi-dung" rows="4" required>Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ.</textarea>
+            <textarea id="noi-dung" name="noi-dung" rows="4" required aria-label="Nội dung">Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ.</textarea>
           </div>
 
           <div class="dong-y">
-            <input type="checkbox" id="dong-y" name="dong-y" checked />
+            <input type="checkbox" id="dong-y" name="dong-y" checked aria-label="Đồng ý nhận email phản hồi" />
             <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
           </div>
 
           <div class="nhom-nut">
-            <button type="submit" class="nut-gui">Gửi liên hệ</button>
-            <button type="reset" class="nut-nhap-lai">Nhập lại</button>
+            <button type="submit" class="nut-gui" aria-label="Gửi liên hệ">Gửi liên hệ</button>
+            <button type="reset" class="nut-nhap-lai" aria-label="Nhập lại biểu mẫu">Nhập lại</button>
           </div>
         </form>
       </article>
