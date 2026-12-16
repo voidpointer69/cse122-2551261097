@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light dark;
+  --mau-nen: #f1f1f1;
+  --mau-den: #000000;
+  --mau-the: #ffffff;
+  --mau-do: #c62828;
+  --rong-khung: 460px;
+  --bo-goc: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 24px 12px;
+  min-height: 100dvh;
+  background-color: var(--mau-nen);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+  display: grid;
+  gap: 28px;
+  width: 100%;
+  max-width: var(--rong-khung);
+}
+
+.an-tieu-de {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.dong-ho {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 36px 16px;
+  background-color: var(--mau-den);
+  border-radius: var(--bo-goc);
+}
