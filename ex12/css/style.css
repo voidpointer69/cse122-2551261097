@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light dark;
+  --mau-do: #c62828;
+  --mau-xanh: #1565c0;
+  --mau-nut: #546e7a;
+  --mau-trang: #ffffff;
+  --mau-khung: rgba(255, 255, 255, 0.94);
+  --mau-to: #ffffff;
+  --mau-vien: #cccccc;
+  --mau-chu: #1e293b;
+  --bong: 0 10px 25px rgba(0, 0, 0, 0.2);
+  --rong-khung: 420px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 24px 12px;
+  min-height: 100dvh;
+  background: url("../images/Nen.gif") repeat;
+  color: var(--mau-chu);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+  width: 100%;
+  max-width: var(--rong-khung);
+}
+
+.khung-bai {
+  display: grid;
+  gap: 20px;
+  padding: 24px;
+  background-color: var(--mau-khung);
+  border-radius: 10px;
+  box-shadow: var(--bong);
+}
+
+.an-tieu-de {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
