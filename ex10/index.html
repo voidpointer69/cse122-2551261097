@@ -20,6 +20,52 @@
         </header>
 
         <form action="#" method="post">
+          <div class="dong-2-cot">
+            <div class="truong">
+              <label for="ho-ten">Họ và tên</label>
+              <input
+                type="text"
+                id="ho-ten"
+                name="ho-ten"
+                value="Nguyễn Văn An"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="truong">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                value="an.nv@tlu.edu.vn"
+                autocomplete="email"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="dong-2-cot">
+            <div class="truong">
+              <label for="dien-thoai">Số điện thoại</label>
+              <input
+                type="tel"
+                id="dien-thoai"
+                name="dien-thoai"
+                value="0987 654 321"
+                autocomplete="tel"
+                required
+              />
+            </div>
+            <div class="truong">
+              <label for="chu-de">Chủ đề</label>
+              <select id="chu-de" name="chu-de">
+                <option value="khoa-hoc">Hỏi về khoá học</option>
+                <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
+                <option value="khac">Khác</option>
+              </select>
+            </div>
+          </div>
         </form>
       </article>
     </main>
