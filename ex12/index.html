@@ -9,32 +9,32 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <main>
-      <article class="khung-bai">
+    <main aria-label="Ứng dụng in lịch tờ">
+      <article class="khung-bai" aria-label="Khung lịch">
         <h1 class="an-tieu-de">In lịch tờ theo ngày, tháng, năm</h1>
-        <section class="to-lich" id="ket-qua">
+        <section class="to-lich" id="ket-qua" aria-label="Tờ lịch bloc">
           <div class="nam"></div>
           <div class="thang"></div>
           <div class="ngay"></div>
           <div class="thu"></div>
         </section>
 
-        <p class="chao" id="loi-chao"></p>
+        <p class="chao" id="loi-chao" aria-label="Lời chào"></p>
 
-        <form class="form-lich" id="form-lich" action="#" method="get">
+        <form class="form-lich" id="form-lich" action="#" method="get" aria-label="Tra cứu ngày">
           <div class="truong">
             <label for="o-ngay">Ngày</label>
-            <input type="number" id="o-ngay" name="o-ngay" min="1" max="31" inputmode="numeric" required />
+            <input type="number" id="o-ngay" name="o-ngay" min="1" max="31" inputmode="numeric" required aria-label="Ngày" />
           </div>
           <div class="truong">
             <label for="o-thang">Tháng</label>
-            <input type="number" id="o-thang" name="o-thang" min="1" max="12" inputmode="numeric" required />
+            <input type="number" id="o-thang" name="o-thang" min="1" max="12" inputmode="numeric" required aria-label="Tháng" />
           </div>
           <div class="truong">
             <label for="o-nam">Năm</label>
-            <input type="number" id="o-nam" name="o-nam" min="1000" max="9999" inputmode="numeric" required />
+            <input type="number" id="o-nam" name="o-nam" min="1000" max="9999" inputmode="numeric" required aria-label="Năm" />
           </div>
-          <button type="submit">In lịch</button>
+          <button type="submit" aria-label="In lịch">In lịch</button>
         </form>
         <p class="loi" id="thong-bao" role="alert" hidden>Ngày không hợp lệ, vui lòng kiểm tra lại.</p>
       </article>
