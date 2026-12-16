@@ -48,3 +48,9 @@ header p {
   color: var(--mau-phu);
   font-size: 14px;
 }
+
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--khoang-cach);
+}
