@@ -54,3 +54,23 @@ header p {
   grid-template-columns: repeat(3, 1fr);
   gap: var(--khoang-cach);
 }
+
+figure {
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--mau-the);
+  border-radius: var(--bo-goc);
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: var(--cao-anh);
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 10px 12px;
+  color: var(--mau-phu);
+  font-size: 13px;
+}
