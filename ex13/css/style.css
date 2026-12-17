@@ -50,3 +50,25 @@ main {
   background-color: var(--mau-den);
   border-radius: var(--bo-goc);
 }
+
+.chu-so {
+  display: block;
+  width: 40px;
+  height: auto;
+}
+
+.hai-cham {
+  display: block;
+  width: 20px;
+  height: auto;
+}
+
+.chao {
+  margin: 0;
+  padding: 16px 24px;
+  background-color: var(--mau-the);
+  color: var(--mau-do);
+  border-radius: var(--bo-goc);
+  font-size: 48px;
+  text-align: center;
+}
