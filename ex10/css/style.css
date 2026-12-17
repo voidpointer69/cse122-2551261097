@@ -151,3 +151,15 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-nen: #0f172a;
+    --mau-the: #1e293b;
+    --mau-chu: #e2e8f0;
+    --mau-nhan: #cbd5e1;
+    --mau-vien: #475569;
+    --mau-nut-phu: #334155;
+    --bong: 0 10px 25px rgba(0, 0, 0, 0.4);
+  }
+}
