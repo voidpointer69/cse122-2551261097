@@ -9,6 +9,7 @@
 
 ```
 cse122-2551261097/
+├── .gitignore
 ├── ex01/
 │   ├── index.html
 │   └── css/
@@ -65,6 +66,134 @@ cse122-2551261097/
 │   ├── index.html
 │   └── css/
 │       └── style.css
+├── ex10/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── cafe-tran.jpg
+├── ex11/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── ha-long-bay.jpg
+├── ex12/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── hanoi-temple.jpg
+├── ex13/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── sapa-lanterns.jpg
+├── ex14/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── nha-trang-beach.jpg
+├── ex15/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── huong-tinh-fruit.jpg
+├── ex16/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── dalat-lake.jpg
+├── ex17/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── phong-dan-ferry.jpg
+├── ex18/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── can-bo-festival.jpg
+├── ex19/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── bac-ninh-boat.jpg
+├── ex20/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── ha-long-grotto.jpg
+├── ex21/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── phong-dan-view.jpg
+├── ex22/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── ha-long-fog.jpg
+├── ex23/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── hoian-ancient.jpg
+├── ex24/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── huong-giang-wood.jpg
+├── ex25/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── nha-trang-house.jpg
+├── ex26/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── huong-tinh-sweet.jpg
+├── ex27/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── dalat-mountain.jpg
+├── ex28/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── huong-tinh-coffee.jpg
+├── ex29/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── bac-ninh-festival.jpg
+├── ex30/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── ha-long-sunset.jpg
+├── note.md
+├── prompts.md
 └── README.md
 ```
 
@@ -108,4 +237,4 @@ Sau đó truy cập địa chỉ: `http://localhost:8000` trên trình duyệt w
 
 ---
 
-*Lưu ý: Project này bao gồm các bài tập từ ex01 đến ex09*
+*Lưu ý: Project này bao gồm các bài tập từ ex01 đến ex30*
