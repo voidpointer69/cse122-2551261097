@@ -52,3 +52,31 @@ main {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.to-lich {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 18px;
+  background-color: var(--mau-to);
+  border: 1px solid var(--mau-vien);
+  border-radius: 8px;
+}
+
+.nam {
+  color: var(--mau-do);
+  font-size: 14px;
+}
+
+.thang,
+.thu {
+  color: var(--mau-xanh);
+  font-size: 18px;
+}
+
+.ngay {
+  color: var(--mau-do);
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.2;
+}
