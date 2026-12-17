@@ -91,3 +91,11 @@ main {
     font-size: 32px;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-nen: #0f172a;
+    --mau-the: #1e293b;
+    --mau-do: #ef9a9a;
+  }
+}
