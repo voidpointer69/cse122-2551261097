@@ -106,3 +106,37 @@ button {
 textarea {
   resize: vertical;
 }
+
+.dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.dong-y input {
+  margin: 0;
+  accent-color: var(--mau-chinh);
+}
+
+.nhom-nut {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: var(--bo-goc);
+  cursor: pointer;
+}
+
+.nut-gui {
+  background-color: var(--mau-chinh);
+  color: var(--mau-trang);
+}
+
+.nut-nhap-lai {
+  background-color: var(--mau-nut-phu);
+  color: var(--mau-chu);
+}
