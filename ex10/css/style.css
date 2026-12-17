@@ -59,3 +59,50 @@ header p {
   margin: 0;
   font-size: 13px;
 }
+
+form {
+  display: grid;
+  gap: var(--khoang-cach);
+  padding: 24px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--khoang-cach);
+}
+
+.truong {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.truong label {
+  color: var(--mau-nhan);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  font-size: 14px;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  width: 100%;
+  padding: 9px 12px;
+  background-color: var(--mau-the);
+  color: var(--mau-chu);
+  border: 1px solid var(--mau-vien);
+  border-radius: var(--bo-goc);
+}
+
+textarea {
+  resize: vertical;
+}
