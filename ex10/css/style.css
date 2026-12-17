@@ -140,3 +140,14 @@ button {
   background-color: var(--mau-nut-phu);
   color: var(--mau-chu);
 }
+
+@media (max-width: 560px) {
+  header,
+  form {
+    padding: 18px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+  }
+}
