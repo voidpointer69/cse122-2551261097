@@ -156,3 +156,15 @@ main {
     align-self: auto;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-do: #ef9a9a;
+    --mau-xanh: #90caf9;
+    --mau-khung: rgba(15, 23, 42, 0.94);
+    --mau-to: #1e293b;
+    --mau-vien: #475569;
+    --mau-chu: #e2e8f0;
+    --bong: 0 10px 25px rgba(0, 0, 0, 0.5);
+  }
+}
