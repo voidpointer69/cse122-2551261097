@@ -72,3 +72,22 @@ main {
   font-size: 48px;
   text-align: center;
 }
+
+@media (max-width: 480px) {
+  .dong-ho {
+    gap: 2px;
+    padding: 24px 8px;
+  }
+
+  .chu-so {
+    width: 30px;
+  }
+
+  .hai-cham {
+    width: 15px;
+  }
+
+  .chao {
+    font-size: 32px;
+  }
+}
