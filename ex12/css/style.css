@@ -1,17 +1,15 @@
 :root {
   color-scheme: light dark;
-  --mau-nen: #f1f5f9;
-  --mau-the: #ffffff;
-  --mau-chu: #1e293b;
-  --mau-nhan: #334155;
-  --mau-vien: #cbd5e1;
-  --mau-chinh: #0f766e;
+  --mau-do: #c62828;
+  --mau-xanh: #1565c0;
+  --mau-nut: #546e7a;
   --mau-trang: #ffffff;
-  --mau-nut-phu: #e2e8f0;
-  --bong: 0 10px 25px rgba(15, 23, 42, 0.12);
-  --rong-the: 660px;
-  --khoang-cach: 16px;
-  --bo-goc: 6px;
+  --mau-khung: rgba(255, 255, 255, 0.94);
+  --mau-to: #ffffff;
+  --mau-vien: #cccccc;
+  --mau-chu: #1e293b;
+  --bong: 0 10px 25px rgba(0, 0, 0, 0.2);
+  --rong-khung: 420px;
 }
 
 *,
@@ -27,139 +25,134 @@ body {
   margin: 0;
   padding: 24px 12px;
   min-height: 100dvh;
-  background-color: var(--mau-nen);
+  background: url("../images/Nen.gif") repeat;
   color: var(--mau-chu);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 main {
   width: 100%;
-  max-width: var(--rong-the);
+  max-width: var(--rong-khung);
 }
 
-.the-form {
-  overflow: hidden;
-  background-color: var(--mau-the);
-  border-radius: 12px;
+.khung-bai {
+  display: grid;
+  gap: 20px;
+  padding: 24px;
+  background-color: var(--mau-khung);
+  border-radius: 10px;
   box-shadow: var(--bong);
 }
 
-header {
-  padding: 20px 26px;
-  background-color: var(--mau-chinh);
-  color: var(--mau-trang);
+.an-tieu-de {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-h1 {
-  margin: 0 0 6px;
-  font-size: 22px;
-}
-
-header p {
-  margin: 0;
-  font-size: 13px;
-}
-
-form {
+.to-lich {
   display: grid;
-  gap: var(--khoang-cach);
-  padding: 24px 26px;
+  justify-items: center;
+  gap: 2px;
+  padding: 18px;
+  background-color: var(--mau-to);
+  border: 1px solid var(--mau-vien);
+  border-radius: 8px;
 }
 
-.dong-2-cot {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--khoang-cach);
+.nam {
+  color: var(--mau-do);
+  font-size: 14px;
+}
+
+.thang,
+.thu {
+  color: var(--mau-xanh);
+  font-size: 18px;
+}
+
+.ngay {
+  color: var(--mau-do);
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.chao {
+  margin: 16px 0;
+  color: var(--mau-do);
+  font-size: 20px;
+  font-style: italic;
+  text-align: center;
+}
+
+.form-lich {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  background-color: var(--mau-to);
+  border: 2px solid var(--mau-xanh);
+  border-radius: 8px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .truong {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-}
-
-.truong label {
-  color: var(--mau-nhan);
-  font-size: 13px;
-  font-weight: bold;
-}
-
-input,
-select,
-textarea,
-button {
-  font: inherit;
+  align-items: center;
+  gap: 4px;
   font-size: 14px;
 }
 
-.truong input,
-.truong select,
-.truong textarea {
-  width: 100%;
-  padding: 9px 12px;
-  background-color: var(--mau-the);
+.truong input {
+  width: 72px;
+  padding: 4px 6px;
+  background-color: var(--mau-to);
   color: var(--mau-chu);
   border: 1px solid var(--mau-vien);
-  border-radius: var(--bo-goc);
+  border-radius: 4px;
+  font: inherit;
+  text-align: center;
 }
 
-textarea {
-  resize: vertical;
-}
-
-.dong-y {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 13px;
-}
-
-.dong-y input {
-  margin: 0;
-  accent-color: var(--mau-chinh);
-}
-
-.nhom-nut {
-  display: flex;
-  gap: 8px;
-}
-
-button {
-  padding: 10px 18px;
+.form-lich button {
+  align-self: flex-end;
+  padding: 10px 14px;
+  background-color: var(--mau-nut);
+  color: var(--mau-trang);
   border: none;
-  border-radius: var(--bo-goc);
+  border-radius: 4px;
+  font: inherit;
   cursor: pointer;
 }
 
-.nut-gui {
-  background-color: var(--mau-chinh);
-  color: var(--mau-trang);
+.loi {
+  margin: 0;
+  color: var(--mau-do);
+  font-size: 14px;
+  text-align: center;
 }
 
-.nut-nhap-lai {
-  background-color: var(--mau-nut-phu);
-  color: var(--mau-chu);
-}
-
-@media (max-width: 560px) {
-  header,
-  form {
-    padding: 18px;
+@media (max-width: 480px) {
+  .khung-bai {
+    padding: 16px;
   }
 
-  .dong-2-cot {
-    grid-template-columns: 1fr;
+  .form-lich {
+    flex-wrap: wrap;
   }
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --mau-nen: #0f172a;
-    --mau-the: #1e293b;
-    --mau-chu: #e2e8f0;
-    --mau-nhan: #cbd5e1;
-    --mau-vien: #475569;
-    --mau-nut-phu: #334155;
-    --bong: 0 10px 25px rgba(0, 0, 0, 0.4);
+  .truong input {
+    width: 64px;
+  }
+
+  .form-lich button {
+    width: 100%;
+    align-self: auto;
   }
 }
