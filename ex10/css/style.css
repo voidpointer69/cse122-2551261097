@@ -43,3 +43,19 @@ main {
   border-radius: 12px;
   box-shadow: var(--bong);
 }
+
+header {
+  padding: 20px 26px;
+  background-color: var(--mau-chinh);
+  color: var(--mau-trang);
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+header p {
+  margin: 0;
+  font-size: 13px;
+}
