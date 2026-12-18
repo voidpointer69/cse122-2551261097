@@ -11,6 +11,7 @@ function dinhDang(chuoi) {
 
 function hienThi() {
   phepTinh.textContent = dinhDang(bieuThuc) + (daTinh ? " =" : "");
+  capNhatKetQua();
 }
 
 function themKyTu(kyTu) {
@@ -53,3 +54,91 @@ banPhim.addEventListener("click", function (event) {
     themKyTu(nut.dataset.giaTri);
   }
 });
+
+function tinhGiaTri(chuoi) {
+  const thieu = chuoi.split("(").length - chuoi.split(")").length;
+  const day = chuoi + ")".repeat(Math.max(thieu, 0));
+  const cacMa = day.match(/\d+\.?\d*|\.\d+|[+−×÷%()]/g) || [];
+  if (cacMa.join("") !== day) {
+    throw new Error("Ký tự không hợp lệ");
+  }
+  let vt = 0;
+
+  function bieuThucCong() {
+    let gia = hangNhan();
+    while (cacMa[vt] === "+" || cacMa[vt] === "−") {
+      const dau = cacMa[vt++];
+      const so = hangNhan();
+      gia = dau === "+" ? gia + so : gia - so;
+    }
+    return gia;
+  }
+
+  function hangNhan() {
+    let gia = dauSo();
+    while (cacMa[vt] === "×" || cacMa[vt] === "÷") {
+      const dau = cacMa[vt++];
+      const so = dauSo();
+      gia = dau === "×" ? gia * so : gia / so;
+    }
+    return gia;
+  }
+
+  function dauSo() {
+    if (cacMa[vt] === "−") {
+      vt++;
+      return -dauSo();
+    }
+    if (cacMa[vt] === "+") {
+      vt++;
+      return dauSo();
+    }
+    return phanTram();
+  }
+
+  function phanTram() {
+    let gia = soHang();
+    while (cacMa[vt] === "%") {
+      vt++;
+      gia /= 100;
+    }
+    return gia;
+  }
+
+  function soHang() {
+    const ma = cacMa[vt++];
+    if (ma === "(") {
+      const gia = bieuThucCong();
+      if (cacMa[vt++] !== ")") {
+        throw new Error("Thiếu ngoặc đóng");
+      }
+      return gia;
+    }
+    if (ma !== undefined && /^[\d.]/.test(ma)) {
+      return parseFloat(ma);
+    }
+    throw new Error("Sai cú pháp");
+  }
+
+  const ketQuaCuoi = bieuThucCong();
+  if (vt !== cacMa.length || !Number.isFinite(ketQuaCuoi)) {
+    throw new Error("Biểu thức không hợp lệ");
+  }
+  return ketQuaCuoi;
+}
+
+function dinhDangSo(so) {
+  return String(parseFloat(so.toPrecision(12))).replace(/^-/, "−");
+}
+
+function capNhatKetQua() {
+  if (bieuThuc === "") {
+    ketQua.textContent = "0";
+    return;
+  }
+  try {
+    ketQua.textContent = dinhDangSo(tinhGiaTri(bieuThuc));
+  } catch (loi) {
+    return;
+  }
+}
