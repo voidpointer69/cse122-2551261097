@@ -125,3 +125,21 @@ main {
   background-color: var(--mau-nut-bang);
 }
 
+@media (max-width: 360px) {
+  .may-tinh {
+    padding: 12px;
+  }
+
+  .ban-phim {
+    gap: 8px;
+  }
+
+  .nut {
+    height: 48px;
+    font-size: 18px;
+  }
+
+  .ket-qua {
+    font-size: 28px;
+  }
+}
