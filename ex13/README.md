@@ -2,7 +2,7 @@
 
 ## Mô tả
 
-Đồng hồ hiển thị giờ:phút:giây bằng các ảnh `00.gif` đến `09.gif`, cập nhật mỗi giây bằng `setInterval`, kèm lời chào theo giờ hệ thống và hỗ trợ dark mode.
+Đồng hồ hiển thị giờ:phút:giây bằng các ảnh `00.gif` đến `09.gif`, cập nhật mỗi giây bằng `setInterval`, kèm lời chào theo giờ hệ thống.
 
 ## Cách sử dụng
 
