@@ -26,7 +26,6 @@ body {
   min-height: 100dvh;
   background-color: var(--mau-nen);
   color: var(--mau-chu);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 main {
@@ -57,4 +56,40 @@ h1 {
   color: var(--mau-xanh-dam);
   font-size: 14px;
   font-style: italic;
+}
+
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.the {
+  overflow: hidden;
+  border: 1px solid var(--mau-vien);
+  border-radius: 8px;
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: var(--cao-anh);
+  object-fit: cover;
+  border-bottom: 3px solid var(--mau-xanh);
+}
+
+.the h2 {
+  margin: 0;
+  padding: 12px 12px 4px;
+  color: var(--mau-xanh);
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.the p {
+  margin: 0;
+  padding: 0 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
 }
