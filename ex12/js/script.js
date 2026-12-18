@@ -45,3 +45,13 @@ function chonLoiChao() {
 }
 
 loiChao.textContent = chonLoiChao();
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  const hopLe = hienThiLich(
+    Number(oNgay.value),
+    Number(oThang.value),
+    Number(oNam.value)
+  );
+  thongBao.hidden = hopLe;
+});
