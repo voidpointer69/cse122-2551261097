@@ -19,3 +19,5 @@ function capNhat() {
 }
 
 capNhat();
+
+setInterval(capNhat, 1000);
