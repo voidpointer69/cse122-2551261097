@@ -21,3 +21,16 @@ function capNhat() {
 capNhat();
 
 setInterval(capNhat, 1000);
+
+function chonLoiChao() {
+  const gio = new Date().getHours();
+  if (gio < 12) {
+    return "Chào buổi sáng";
+  }
+  if (gio < 18) {
+    return "Chào buổi chiều";
+  }
+  return "Chào buổi tối";
+}
+
+loiChao.textContent = chonLoiChao();
