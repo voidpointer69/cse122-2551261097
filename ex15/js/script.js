@@ -142,3 +142,32 @@ function capNhatKetQua() {
     return;
   }
 }
+
+function xoaHet() {
+  bieuThuc = "";
+  daTinh = false;
+  hienThi();
+}
+
+function tinhKetQua() {
+  if (bieuThuc === "" || daTinh) {
+    return;
+  }
+  try {
+    ketQua.textContent = dinhDangSo(tinhGiaTri(bieuThuc));
+    daTinh = true;
+    hienThi();
+  } catch (loi) {
+    ketQua.textContent = "Lỗi";
+  }
+}
+
+function xuLyNut(giaTri) {
+  if (giaTri === "C") {
+    xoaHet();
+  } else if (giaTri === "=") {
+    tinhKetQua();
+  } else {
+    themKyTu(giaTri);
+  }
+}
