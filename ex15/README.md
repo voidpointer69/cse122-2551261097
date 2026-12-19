@@ -23,4 +23,4 @@ Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HT
 
 ## Tác giả và liên hệ
 
-Repository: [voidpointer69/cse122-2551261019](https://github.com/voidpointer69/cse122-2551261097.git)
+Repository: [voidpointer69/cse122-2551261097](https://github.com/voidpointer69/cse122-2551261097.git)
