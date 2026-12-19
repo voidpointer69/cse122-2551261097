@@ -33,3 +33,27 @@ main,
   width: 100%;
   max-width: var(--rong-bai);
 }
+
+h1 {
+  margin: 0 0 16px;
+  color: var(--mau-cam);
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: normal;
+}
+
+.chan-trang {
+  margin-top: 24px;
+  color: var(--mau-phu);
+  font-size: 13px;
+  text-align: center;
+}
+
+.chan-trang p {
+  margin: 0;
+}
