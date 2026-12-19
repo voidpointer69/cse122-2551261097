@@ -1,0 +1,42 @@
+const danhSach = document.getElementById("danh-sach");
+const thongKe = document.getElementById("thong-ke");
+const form = document.getElementById("form-them");
+const oNhap = document.getElementById("o-nhap");
+
+let cacViec = [
+  { id: 1, ten: "Đọc chương HTML5 cơ bản", xong: true },
+  { id: 2, ten: "Làm bài tập CSS Grid", xong: false },
+  { id: 3, ten: "Quay video OBS nộp bài", xong: false },
+];
+let idTiepTheo = 4;
+
+function taoMuc(viec) {
+  const muc = document.createElement("li");
+  muc.className = viec.xong ? "muc done" : "muc";
+  muc.dataset.id = viec.id;
+
+  const oKiem = document.createElement("input");
+  oKiem.type = "checkbox";
+  oKiem.className = "o-kiem";
+  oKiem.checked = viec.xong;
+  oKiem.setAttribute("aria-label", "Hoàn thành: " + viec.ten);
+
+  const ten = document.createElement("span");
+  ten.className = "ten-viec";
+  ten.textContent = viec.ten;
+
+  const nutXoa = document.createElement("button");
+  nutXoa.type = "button";
+  nutXoa.className = "nut-xoa";
+  nutXoa.textContent = "Xoá";
+  nutXoa.setAttribute("aria-label", "Xoá: " + viec.ten);
+
+  muc.append(oKiem, ten, nutXoa);
+  return muc;
+}
+
+function hienThiDanhSach() {
+  danhSach.replaceChildren(...cacViec.map(taoMuc));
+}
+
+hienThiDanhSach();
