@@ -1,0 +1,35 @@
+:root {
+  --mau-nen: #fffaf0;
+  --mau-chu: #3b2f2f;
+  --mau-cam: #e65100;
+  --mau-xanh: #2e7d32;
+  --mau-xanh-nhat: #f4fbf4;
+  --mau-phu: #7a6a5f;
+  --rong-bai: 900px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 24px 16px;
+  min-height: 100dvh;
+  background-color: var(--mau-nen);
+  color: var(--mau-chu);
+  font-family: serif;
+}
+
+.dau-trang,
+main,
+.chan-trang {
+  width: 100%;
+  max-width: var(--rong-bai);
+}
