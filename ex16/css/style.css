@@ -141,3 +141,24 @@ header p {
   color: var(--mau-xam);
   text-decoration: line-through;
 }
+
+.nut-xoa {
+  padding: 5px 12px;
+  background-color: var(--mau-xoa-nen);
+  color: var(--mau-xoa-chu);
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.chan-trang {
+  padding: 18px 24px;
+  color: var(--mau-xam);
+  font-size: 13px;
+}
+
+.chan-trang p {
+  margin: 0;
+}
