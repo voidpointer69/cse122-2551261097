@@ -57,3 +57,31 @@ h1 span {
 .chan-trang p {
   margin: 0;
 }
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.noi-dung p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  padding-right: 8px;
+  color: var(--mau-cam);
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 0.9;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
