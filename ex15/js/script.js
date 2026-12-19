@@ -51,7 +51,7 @@ function themKyTu(kyTu) {
 banPhim.addEventListener("click", function (event) {
   const nut = event.target.closest("button");
   if (nut) {
-    themKyTu(nut.dataset.giaTri);
+    xuLyNut(nut.dataset.giaTri);
   }
 });
 
