@@ -162,3 +162,19 @@ header p {
 .chan-trang p {
   margin: 0;
 }
+
+@media (max-width: 480px) {
+  header,
+  .thanh-nhap,
+  .chan-trang {
+    padding: 16px;
+  }
+
+  .danh-sach {
+    padding: 0 16px;
+  }
+
+  .thanh-nhap button {
+    padding: 10px 14px;
+  }
+}
