@@ -1,5 +1,4 @@
 :root {
-  color-scheme: light dark;
   --mau-nen: #f3f1fa;
   --mau-the: #ffffff;
   --mau-chu: #1f2937;
@@ -29,7 +28,6 @@ body {
   min-height: 100dvh;
   background-color: var(--mau-nen);
   color: var(--mau-chu);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 main {
@@ -91,4 +89,55 @@ header p {
 
 .thanh-nhap button:hover {
   filter: brightness(1.15);
+}
+
+.danh-sach {
+  margin: 0;
+  padding: 0 24px;
+  list-style: none;
+}
+
+.muc {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--mau-vien);
+  cursor: pointer;
+}
+
+.o-kiem {
+  flex-shrink: 0;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  background-color: var(--mau-the);
+  border: 2px solid var(--mau-tim-nhat);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.o-kiem:focus-visible,
+.thanh-nhap input:focus-visible,
+.thanh-nhap button:focus-visible,
+.nut-xoa:focus-visible {
+  outline: 3px solid var(--mau-tim-nhat);
+  outline-offset: 2px;
+}
+
+.ten-viec {
+  flex: 1;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.done .o-kiem {
+  background-color: var(--mau-tim);
+  border-color: var(--mau-tim);
+}
+
+.done .ten-viec {
+  color: var(--mau-xam);
+  text-decoration: line-through;
 }
