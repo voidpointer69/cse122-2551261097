@@ -1,5 +1,4 @@
 :root {
-  color-scheme: light dark;
   --mau-nen: #fff7ed;
   --mau-the: #ffffff;
   --mau-vien-the: #fed7aa;
@@ -30,7 +29,6 @@ body {
   min-height: 100dvh;
   background-color: var(--mau-nen);
   color: var(--mau-chu);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 main {
@@ -44,4 +42,47 @@ main {
   border: 1px solid var(--mau-vien-the);
   border-radius: 12px;
   box-shadow: 0 10px 28px rgba(194, 65, 12, 0.1);
+}
+
+header {
+  margin-bottom: 16px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  color: var(--mau-tieu-de);
+  font-size: 24px;
+}
+
+header p {
+  margin: 0;
+  color: var(--mau-phu);
+  font-size: 13px;
+}
+
+.truong {
+  margin-bottom: 4px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: var(--mau-the);
+  color: var(--mau-chu);
+  border: 2px solid var(--mau-vien-o);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+}
+
+input:focus-visible {
+  outline: 3px solid var(--mau-vien-the);
+  outline-offset: 1px;
 }
