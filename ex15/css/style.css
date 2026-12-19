@@ -123,6 +123,7 @@ main {
 
 .nut-bang {
   background-color: var(--mau-nut-bang);
+  grid-column: span 4;
 }
 
 @media (max-width: 360px) {
