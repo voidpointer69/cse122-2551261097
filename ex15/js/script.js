@@ -171,3 +171,34 @@ function xuLyNut(giaTri) {
     themKyTu(giaTri);
   }
 }
+
+const PHIM_DOI = {
+  "*": "×",
+  "/": "÷",
+  "-": "−",
+  ",": ".",
+  Enter: "=",
+  Escape: "C",
+  Delete: "C",
+  c: "C",
+};
+
+document.addEventListener("keydown", function (event) {
+  if (event.ctrlKey || event.metaKey || event.altKey) {
+    return;
+  }
+  if (event.key === "Backspace") {
+    if (daTinh) {
+      xoaHet();
+    } else {
+      bieuThuc = bieuThuc.slice(0, -1);
+      hienThi();
+    }
+    return;
+  }
+  const giaTri = PHIM_DOI[event.key] || event.key;
+  if (/^[0-9.+×÷−%()=C]$/.test(giaTri)) {
+    event.preventDefault();
+    xuLyNut(giaTri);
+  }
+});
