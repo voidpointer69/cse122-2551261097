@@ -1,4 +1,4 @@
-# Bài tập HTML và CSS - Bài 08: Ai? Cái gì? Ở đâu?
+# Bài tập HTML, CSS và JavaScript - Bài 15: Ứng dụng Máy tính bỏ túi đơn giản
 
 ## Mô tả
 
