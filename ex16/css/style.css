@@ -43,3 +43,52 @@ main {
   border-radius: 12px;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
 }
+
+header {
+  padding: 18px 24px;
+  background-color: var(--mau-tim);
+  color: var(--mau-trang);
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+header p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 20px 24px;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  background-color: var(--mau-the);
+  color: var(--mau-chu);
+  border: 1px solid var(--mau-vien-o);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.thanh-nhap button {
+  padding: 10px 20px;
+  background-color: var(--mau-tim);
+  color: var(--mau-trang);
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.thanh-nhap button:hover {
+  filter: brightness(1.15);
+}
