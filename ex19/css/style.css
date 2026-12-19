@@ -1,0 +1,36 @@
+:root {
+  --mau-nen: #fffdf7;
+  --mau-chu: #3b2f2f;
+  --mau-vang: #c9a227;
+  --mau-cam: #e07b00;
+  --mau-do: #c62828;
+  --mau-phu: #7a6a5f;
+  --rong-cot-trai: 300px;
+  --rong-bai: 960px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template-columns: var(--rong-cot-trai) 1fr;
+  grid-template-rows: auto auto auto;
+  align-content: center;
+  gap: 16px 24px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  min-height: 100dvh;
+  width: 100%;
+  max-width: var(--rong-bai);
+  background-color: var(--mau-nen);
+  color: var(--mau-chu);
+  font-family: serif;
+}
+
+main {
+  display: contents;
+}
