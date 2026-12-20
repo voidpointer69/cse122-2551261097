@@ -107,3 +107,42 @@ h1 {
   -webkit-text-fill-color: transparent;
   color: transparent;
 }
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.thanh-nut label {
+  padding: 6px 14px;
+  background-color: var(--mau-nut);
+  color: var(--mau-chu);
+  border: 1px solid var(--mau-vien-nut);
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.thanh-nut label:hover {
+  background-color: var(--mau-vien-nut);
+}
+#hu-gray:checked ~ .thanh-nut label[for="hu-gray"],
+#hu-xray:checked ~ .thanh-nut label[for="hu-xray"],
+#hu-invert:checked ~ .thanh-nut label[for="hu-invert"],
+#hu-fliph:checked ~ .thanh-nut label[for="hu-fliph"],
+#hu-flipv:checked ~ .thanh-nut label[for="hu-flipv"],
+#hu-glow:checked ~ .thanh-nut label[for="hu-glow"],
+#hu-shadow:checked ~ .thanh-nut label[for="hu-shadow"],
+#hu-bold-shadow:checked ~ .thanh-nut label[for="hu-bold-shadow"],
+#hu-dropshadow:checked ~ .thanh-nut label[for="hu-dropshadow"],
+#hu-blur:checked ~ .thanh-nut label[for="hu-blur"],
+#hu-wave:checked ~ .thanh-nut label[for="hu-wave"],
+#hu-mask:checked ~ .thanh-nut label[for="hu-mask"],
+#hu-alpha:checked ~ .thanh-nut label[for="hu-alpha"] {
+  background-color: var(--mau-xanh);
+  border-color: var(--mau-xanh);
+  color: var(--mau-trang);
+}
