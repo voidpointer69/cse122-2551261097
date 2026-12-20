@@ -85,3 +85,10 @@ function xoaViec(id) {
   hienThiDanhSach();
   oNhap.focus();
 }
+
+function capNhatThongKe() {
+  const con = cacViec.filter(function (v) {
+    return !v.xong;
+  }).length;
+  thongKe.textContent = "Còn " + con + " việc chưa hoàn thành";
+}
