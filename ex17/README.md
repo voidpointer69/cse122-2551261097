@@ -2,7 +2,7 @@
 
 ## Mô tả
 
-Biểu mẫu "Đăng ký tài khoản" kiểm tra dữ liệu ngay trên trình duyệt: họ tên tối thiểu 2 ký tự, email đúng định dạng bằng biểu thức chính quy, mật khẩu tối thiểu 6 ký tự và xác nhận mật khẩu phải khớp. Ô nhập đổi viền xanh hoặc đỏ kèm thông báo ngay khi gõ và khi bấm nút Đăng ký. Giao diện hỗ trợ dark mode.
+Biểu mẫu "Đăng ký tài khoản" kiểm tra dữ liệu ngay trên trình duyệt: họ tên tối thiểu 2 ký tự, email đúng định dạng bằng biểu thức chính quy, mật khẩu tối thiểu 6 ký tự và xác nhận mật khẩu phải khớp. Ô nhập đổi viền xanh hoặc đỏ kèm thông báo ngay khi gõ và khi bấm nút Đăng ký.
 
 ## Cài đặt
 
