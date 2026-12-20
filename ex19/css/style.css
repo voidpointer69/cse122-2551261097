@@ -85,3 +85,15 @@ h1 {
   color: var(--mau-do);
   font-weight: bold;
 }
+
+.chan-trang {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  color: var(--mau-phu);
+  font-size: 13px;
+  text-align: center;
+}
+
+.chan-trang p {
+  margin: 0;
+}
