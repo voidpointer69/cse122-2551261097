@@ -37,6 +37,7 @@ function taoMuc(viec) {
 
 function hienThiDanhSach() {
   danhSach.replaceChildren(...cacViec.map(taoMuc));
+  capNhatThongKe();
 }
 
 hienThiDanhSach();
