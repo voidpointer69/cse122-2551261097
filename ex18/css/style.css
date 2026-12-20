@@ -91,3 +91,32 @@ h1 span {
   height: auto;
   border-radius: 8px;
 }
+
+.hop-phu {
+  margin-top: 24px;
+  padding: 14px 20px;
+  background-color: var(--mau-xanh-nhat);
+  border: 2px solid var(--mau-xanh);
+  border-radius: 10px;
+}
+
+.hop-phu h2 {
+  margin: 0 0 8px;
+  color: var(--mau-xanh);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.hop-phu ul {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 24px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.hop-phu li {
+  break-inside: avoid;
+}
