@@ -1,4 +1,4 @@
-# Bài tập HTML và CSS - Bài 18: Bài viết "Bông điên điển" và danh sách ẩm thực 2 chuột
+# Bài tập HTML và CSS - Bài 18: Bài viết "Bông điên điển" và danh sách ẩm thực 2 cột
 
 ## Mô tả
 
