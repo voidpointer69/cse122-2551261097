@@ -10,47 +10,66 @@
 ```
 cse122-2551261097/
 ├── .gitignore
+├── README.md
+├── note.md
+├── prompts.md
 ├── ex01/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   └── css/
 │       └── style.css
 ├── ex02/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── greatwall.jpg
 ├── ex03/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── vinh-ha-long.jpg
 ├── ex04/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── da-nang.jpg
 ├── ex05/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── Rose.gif
 ├── ex06/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── Bat.gif
 ├── ex07/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── DoubleRich.jpg
 ├── ex08/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
@@ -63,135 +82,140 @@ cse122-2551261097/
 │       ├── nosmoke.jpg
 │       └── traucau.jpg
 ├── ex09/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   └── css/
 │       └── style.css
 ├── ex10/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── cafe-tran.jpg
 ├── ex11/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
-│       └── ha-long-bay.jpg
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 ├── ex12/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       └── hanoi-temple.jpg
+│   ├── images/
+│   │   └── Nen.gif
+│   └── js/
+│       └── script.js
 ├── ex13/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       └── sapa-lanterns.jpg
+│   ├── images/
+│   │   ├── 00.gif
+│   │   ├── 01.gif
+│   │   ├── 02.gif
+│   │   ├── 03.gif
+│   │   ├── 04.gif
+│   │   ├── 05.gif
+│   │   ├── 06.gif
+│   │   ├── 07.gif
+│   │   ├── 08.gif
+│   │   ├── 09.gif
+│   │   └── haicham.gif
+│   └── js/
+│       └── script.js
 ├── ex14/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       └── nha-trang-beach.jpg
+│   ├── images/
+│   │   ├── 1-vinh-ha-long.jpg
+│   │   ├── 2-son-doong.jpg
+│   │   ├── 3-thac-ban-gioc.jpg
+│   │   ├── 4-fansipan.jpg
+│   │   ├── 5-mekong.jpg
+│   │   └── 6-phong-nha.jpg
+│   └── js/
+│       └── script.js
 ├── ex15/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       └── huong-tinh-fruit.jpg
+│   └── js/
+│       └── script.js
 ├── ex16/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       └── dalat-lake.jpg
+│   └── js/
+│       └── script.js
 ├── ex17/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       └── phong-dan-ferry.jpg
+│   └── js/
+│       └── script.js
 ├── ex18/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
-│       └── can-bo-festival.jpg
+│       └── Diendien.jpg
 ├── ex19/
+│   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
-│       └── bac-ninh-boat.jpg
+│       └── muine.jpg
 ├── ex20/
+│   ├── .gitignore
 │   ├── index.html
-│   ├── css/
-│   │   └── style.css
 │   └── images/
-│       └── ha-long-grotto.jpg
+│       └── Rose.gif
 ├── ex21/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── phong-dan-view.jpg
+│   ├── .gitignore
 ├── ex22/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── ha-long-fog.jpg
+│   ├── .gitignore
 ├── ex23/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── hoian-ancient.jpg
+│   ├── .gitignore
 ├── ex24/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── huong-giang-wood.jpg
+│   ├── .gitignore
 ├── ex25/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── nha-trang-house.jpg
+│   ├── .gitignore
 ├── ex26/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── huong-tinh-sweet.jpg
+│   ├── .gitignore
 ├── ex27/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── dalat-mountain.jpg
+│   ├── .gitignore
 ├── ex28/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── huong-tinh-coffee.jpg
+│   ├── .gitignore
 ├── ex29/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── bac-ninh-festival.jpg
-├── ex30/
-│   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── ha-long-sunset.jpg
+│   ├── .gitignore
 ├── note.md
 ├── prompts.md
 └── README.md
