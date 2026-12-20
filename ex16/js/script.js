@@ -53,3 +53,23 @@ form.addEventListener("submit", function (event) {
   hienThiDanhSach();
   oNhap.focus();
 });
+
+function batTat(id, giuTieuDiem) {
+  const viec = cacViec.find(function (v) {
+    return v.id === id;
+  });
+  viec.xong = !viec.xong;
+  hienThiDanhSach();
+  if (giuTieuDiem) {
+    danhSach.querySelector('[data-id="' + id + '"] .o-kiem').focus();
+  }
+}
+
+danhSach.addEventListener("click", function (event) {
+  const muc = event.target.closest(".muc");
+  if (!muc) {
+    return;
+  }
+  const id = Number(muc.dataset.id);
+  batTat(id, event.target.classList.contains("o-kiem"));
+});
