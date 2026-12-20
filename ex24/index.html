@@ -15,10 +15,10 @@
         <p>Chọn gói phù hợp — hiệu ứng chuyển động và làm nổi bật gói phổ biến.</p>
       </header>
       <main>
-        <section class="bang-gia">
-          <article class="plan">
+        <section class="bang-gia" aria-label="Các gói dịch vụ">
+          <article class="plan" aria-labelledby="plan-starter">
             <span class="huy-hieu">CƠ BẢN</span>
-            <h2>Starter</h2>
+            <h2 id="plan-starter">Starter</h2>
             <p class="gia">
               <span class="so-tien">0</span>
               <span class="don-vi">đ</span>
@@ -28,11 +28,17 @@
               <li>Video hướng dẫn</li>
               <li>Hỗ trợ qua email</li>
             </ul>
-            <button type="button" class="nut">Bắt đầu</button>
+            <button
+              type="button"
+              class="nut"
+              aria-label="Bắt đầu gói Starter"
+            >
+              Bắt đầu
+            </button>
           </article>
-          <article class="plan hot">
+          <article class="plan hot" aria-labelledby="plan-pro">
             <span class="huy-hieu">PHỔ BIẾN NHẤT</span>
-            <h2>Pro</h2>
+            <h2 id="plan-pro">Pro</h2>
             <p class="gia">
               <span class="so-tien">499</span>
               <span class="don-vi">k/tháng</span>
@@ -43,11 +49,17 @@
               <li>Chấm bài + phản hồi</li>
               <li>Hỗ trợ 1-1</li>
             </ul>
-            <button type="button" class="nut nut-chinh">Đăng ký ngay</button>
+            <button
+              type="button"
+              class="nut nut-chinh"
+              aria-label="Đăng ký gói Pro"
+            >
+              Đăng ký ngay
+            </button>
           </article>
-          <article class="plan">
+          <article class="plan" aria-labelledby="plan-team">
             <span class="huy-hieu">NÂNG CAO</span>
-            <h2>Team</h2>
+            <h2 id="plan-team">Team</h2>
             <p class="gia">
               <span class="so-tien">1.2</span>
               <span class="don-vi">tr/tháng</span>
@@ -57,7 +69,13 @@
               <li>Dự án nhóm</li>
               <li>Mentor riêng</li>
             </ul>
-            <button type="button" class="nut">Liên hệ</button>
+            <button
+              type="button"
+              class="nut"
+              aria-label="Liên hệ về gói Team"
+            >
+              Liên hệ
+            </button>
           </article>
         </section>
       </main>
