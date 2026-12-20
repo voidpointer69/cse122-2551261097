@@ -120,3 +120,19 @@ h1 span {
 .hop-phu li {
   break-inside: avoid;
 }
+
+@media (max-width: 720px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hop-phu ul {
+    columns: 1;
+  }
+}
