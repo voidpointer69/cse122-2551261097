@@ -60,3 +60,16 @@ function xoaPhanHoi() {
     document.getElementById(oNhap.id + "-tb").textContent = "";
   });
 }
+
+form.addEventListener("input", function (event) {
+  const oNhap = event.target;
+  if (!cacTruong[oNhap.id]) {
+    return;
+  }
+  trangThai.textContent = "";
+  kiemTraTruong(oNhap);
+  const oXacNhan = document.getElementById("xac-nhan");
+  if (oNhap.id === "mat-khau" && oXacNhan.value !== "") {
+    kiemTraTruong(oXacNhan);
+  }
+});
