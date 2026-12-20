@@ -40,3 +40,16 @@ function hienThiDanhSach() {
 }
 
 hienThiDanhSach();
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  const ten = oNhap.value.trim();
+  if (ten === "") {
+    oNhap.focus();
+    return;
+  }
+  cacViec.push({ id: idTiepTheo++, ten: ten, xong: false });
+  oNhap.value = "";
+  hienThiDanhSach();
+  oNhap.focus();
+});
