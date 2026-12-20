@@ -17,3 +17,30 @@ body.toi {
   --vien: #334155;
   --nhan: #60a5fa;
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+  padding: 24px 16px;
+  min-height: 100dvh;
+  background-color: var(--nen);
+  color: var(--chu);
+  font-family: sans-serif;
+}
+
+.thanh-dau,
+main,
+.chan-trang {
+  width: 100%;
+  max-width: var(--rong-bai);
+}
