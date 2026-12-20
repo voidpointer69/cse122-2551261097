@@ -24,7 +24,6 @@ body {
   min-height: 100dvh;
   background-color: var(--mau-nen);
   color: var(--mau-chu);
-  font-family: serif;
 }
 
 .dau-trang,
@@ -84,4 +83,11 @@ h1 span {
   content: "";
   display: table;
   clear: both;
+}
+
+.cot-phai img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
