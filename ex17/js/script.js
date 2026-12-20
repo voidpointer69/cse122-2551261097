@@ -41,3 +41,22 @@ const cacTruong = {
   "mat-khau": kiemTraMatKhau,
   "xac-nhan": kiemTraXacNhan,
 };
+
+function kiemTraTruong(oNhap) {
+  const loi = cacTruong[oNhap.id](oNhap.value);
+  const thongBao = document.getElementById(oNhap.id + "-tb");
+  oNhap.classList.toggle("loi", loi !== "");
+  oNhap.classList.toggle("ok", loi === "");
+  oNhap.setAttribute("aria-invalid", String(loi !== ""));
+  thongBao.className = loi === "" ? "tb ok" : "tb loi";
+  thongBao.textContent = loi === "" ? "✓ Hợp lệ" : "✗ " + loi;
+  return loi === "";
+}
+
+function xoaPhanHoi() {
+  form.querySelectorAll("input").forEach(function (oNhap) {
+    oNhap.classList.remove("loi", "ok");
+    oNhap.setAttribute("aria-invalid", "false");
+    document.getElementById(oNhap.id + "-tb").textContent = "";
+  });
+}
