@@ -2,7 +2,7 @@
 
 ## Mô tả
 
-Ứng dụng To-do List quản lý công việc bằng mảng trạng thái trong JavaScript: thêm việc (nút hoặc phím Enter), bấm vào dòng để bật tắt hoàn thành, xoá việc và tự đếm số việc chưa hoàn thành. Giao diện hỗ trợ dark mode.
+Ứng dụng To-do List quản lý công việc bằng mảng trạng thái trong JavaScript: thêm việc (nút hoặc phím Enter), bấm vào dòng để bật tắt hoàn thành, xoá việc và tự đếm số việc chưa hoàn thành.
 
 ## Cài đặt
 
