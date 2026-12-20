@@ -97,3 +97,22 @@ h1 {
 .chan-trang p {
   margin: 0;
 }
+
+@media (max-width: 720px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .dau-trang,
+  .anh-chinh,
+  .khung-noi-dung,
+  .chan-trang {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
