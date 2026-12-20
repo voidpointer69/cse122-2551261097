@@ -71,5 +71,17 @@ danhSach.addEventListener("click", function (event) {
     return;
   }
   const id = Number(muc.dataset.id);
+  if (event.target.closest(".nut-xoa")) {
+    xoaViec(id);
+    return;
+  }
   batTat(id, event.target.classList.contains("o-kiem"));
 });
+
+function xoaViec(id) {
+  cacViec = cacViec.filter(function (v) {
+    return v.id !== id;
+  });
+  hienThiDanhSach();
+  oNhap.focus();
+}
