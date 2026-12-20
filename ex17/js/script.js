@@ -73,3 +73,22 @@ form.addEventListener("input", function (event) {
     kiemTraTruong(oXacNhan);
   }
 });
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  let oLoiDau = null;
+  Object.keys(cacTruong).forEach(function (id) {
+    const oNhap = document.getElementById(id);
+    if (!kiemTraTruong(oNhap) && oLoiDau === null) {
+      oLoiDau = oNhap;
+    }
+  });
+  if (oLoiDau !== null) {
+    trangThai.textContent = "";
+    oLoiDau.focus();
+    return;
+  }
+  form.reset();
+  xoaPhanHoi();
+  trangThai.textContent = "Đăng ký thành công!";
+});
