@@ -200,3 +200,19 @@ h1 {
   mask-image: radial-gradient(circle, #000 55%, transparent 75%);
 }
 
+#hu-gray:focus-visible ~ .thanh-nut label[for="hu-gray"],
+#hu-xray:focus-visible ~ .thanh-nut label[for="hu-xray"],
+#hu-invert:focus-visible ~ .thanh-nut label[for="hu-invert"],
+#hu-fliph:focus-visible ~ .thanh-nut label[for="hu-fliph"],
+#hu-flipv:focus-visible ~ .thanh-nut label[for="hu-flipv"],
+#hu-glow:focus-visible ~ .thanh-nut label[for="hu-glow"],
+#hu-shadow:focus-visible ~ .thanh-nut label[for="hu-shadow"],
+#hu-bold-shadow:focus-visible ~ .thanh-nut label[for="hu-bold-shadow"],
+#hu-dropshadow:focus-visible ~ .thanh-nut label[for="hu-dropshadow"],
+#hu-blur:focus-visible ~ .thanh-nut label[for="hu-blur"],
+#hu-wave:focus-visible ~ .thanh-nut label[for="hu-wave"],
+#hu-mask:focus-visible ~ .thanh-nut label[for="hu-mask"],
+#hu-alpha:focus-visible ~ .thanh-nut label[for="hu-alpha"] {
+  outline: 3px solid var(--mau-trang);
+  outline-offset: 2px;
+}
