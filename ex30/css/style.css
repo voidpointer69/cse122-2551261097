@@ -3,3 +3,8 @@
   --sidebar-width: 230px;
   --progress-height: 6px;
 }
+
+body {
+  min-height: 100vh;
+  margin: 0 auto;
+}
