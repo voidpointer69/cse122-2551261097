@@ -3,3 +3,15 @@
   --card-lift: -4px;
   --motion-time: 0.2s;
 }
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+main.container {
+  flex: 1;
+  width: 100%;
+}
