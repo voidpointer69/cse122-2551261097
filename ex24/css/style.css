@@ -22,3 +22,23 @@
   --lift-hover: -4px;
   --duration: 0.3s;
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+  padding: 24px 16px;
+  min-height: 100dvh;
+  background-color: var(--color-page);
+  color: var(--color-text);
+  font-family: sans-serif;
+}
