@@ -106,3 +106,17 @@ h2 {
   margin: 12px 0 6px;
   font-size: 20px;
 }
+
+.gia {
+  margin: 0 0 16px;
+}
+
+.so-tien {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.don-vi {
+  color: var(--color-muted);
+  font-size: 12px;
+}
