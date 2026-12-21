@@ -27,7 +27,6 @@ body {
   min-height: 100dvh;
   background-color: var(--mau-nen);
   color: var(--mau-chu);
-  font-family: sans-serif;
 }
 
 .dau-trang,
@@ -98,7 +97,6 @@ h1 {
 }
 
 .khung-anh figcaption {
-  font-family: serif;
   font-size: 24px;
   font-style: italic;
   background-image: linear-gradient(90deg, #f6d365, #e0a82e, #fff1b8, #e0a82e);
