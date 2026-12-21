@@ -2,3 +2,16 @@
   color-scheme: light dark;
   --content-width: 56rem;
 }
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+main.container {
+  flex: 1;
+  width: 100%;
+  max-width: var(--content-width);
+}
