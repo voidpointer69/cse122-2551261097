@@ -1,0 +1,5 @@
+:root {
+  --card-img-height: 180px;
+  --card-lift: -4px;
+  --motion-time: 0.2s;
+}
