@@ -42,3 +42,32 @@ body {
   color: var(--color-text);
   font-family: sans-serif;
 }
+
+.khung {
+  width: 100%;
+  max-width: var(--width-max);
+  padding: 28px 24px;
+  background-image: linear-gradient(
+    to bottom,
+    var(--color-panel-start),
+    var(--color-panel-end)
+  );
+  border: 1px solid var(--color-panel-border);
+  border-radius: 16px;
+}
+
+.dau-trang {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.dau-trang p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+}
