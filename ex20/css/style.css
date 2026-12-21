@@ -175,3 +175,19 @@ h1 {
   transform: scaleY(-1);
 }
 
+#hu-glow:checked ~ .khung-anh img {
+  filter: drop-shadow(0 0 8px #ffe082) drop-shadow(0 0 20px #ff9800);
+}
+
+#hu-shadow:checked ~ .khung-anh img {
+  filter: drop-shadow(6px 6px 4px rgba(255, 255, 255, 0.5));
+}
+
+#hu-bold-shadow:checked ~ .khung-anh img {
+  filter: drop-shadow(10px 10px 0 var(--mau-xanh));
+}
+
+#hu-dropshadow:checked ~ .khung-anh img {
+  filter: drop-shadow(0 12px 12px rgba(255, 255, 255, 0.35));
+}
+
