@@ -40,7 +40,6 @@ body {
   min-height: 100dvh;
   background-color: var(--color-page);
   color: var(--color-text);
-  font-family: sans-serif;
 }
 
 .khung {
@@ -119,4 +118,17 @@ h2 {
 .don-vi {
   color: var(--color-muted);
   font-size: 12px;
+}
+
+.quyen-loi {
+  flex: 1;
+  margin: 0 0 20px;
+  padding: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  list-style: none;
+}
+
+.quyen-loi li + li {
+  margin-top: 8px;
 }
