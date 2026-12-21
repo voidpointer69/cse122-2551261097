@@ -40,6 +40,7 @@ body {
   min-height: 100dvh;
   background-color: var(--color-page);
   color: var(--color-text);
+  font-family: sans-serif;
 }
 
 .khung {
@@ -131,4 +132,27 @@ h2 {
 
 .quyen-loi li + li {
   margin-top: 8px;
+}
+
+.nut {
+  width: 100%;
+  padding: 10px 16px;
+  background-color: var(--color-soft-button-bg);
+  color: var(--color-soft-button-text);
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nut-chinh {
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+.nut:focus-visible {
+  outline: 3px solid var(--color-accent-border);
+  outline-offset: 2px;
 }
