@@ -1,0 +1,32 @@
+:root {
+  --mau-nen: #eceff1;
+  --mau-chu: #263238;
+  --mau-do: #c62828;
+  --mau-do-dam: #8e0000;
+  --mau-vang: #ffe082;
+  --mau-vien: #dddddd;
+  --mau-trang: #ffffff;
+  --mau-phu: #607d8b;
+  --rong-bai: 1000px;
+  --rong-menu: 200px;
+  --rong-qc: 160px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+  padding: 24px 16px;
+  min-height: 100dvh;
+  background-color: var(--mau-nen);
+  color: var(--mau-chu);
+}
