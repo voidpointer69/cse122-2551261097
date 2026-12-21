@@ -216,3 +216,17 @@ h1 {
   outline: 3px solid var(--mau-trang);
   outline-offset: 2px;
 }
+
+@media (max-width: 480px) {
+  .khung-anh {
+    padding: 12px;
+  }
+
+  .khung-anh figcaption {
+    font-size: 20px;
+  }
+
+  .thanh-nut label {
+    padding: 6px 10px;
+  }
+}
