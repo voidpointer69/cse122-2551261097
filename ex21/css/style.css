@@ -29,4 +29,35 @@ body {
   min-height: 100dvh;
   background-color: var(--mau-nen);
   color: var(--mau-chu);
+  font-family: sans-serif;
+}
+
+.bo-cuc {
+  display: grid;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  grid-template-columns: var(--rong-menu) 1fr var(--rong-qc);
+  grid-template-rows: auto 1fr;
+  width: 100%;
+  max-width: var(--rong-bai);
+  min-height: 480px;
+  background-color: var(--mau-trang);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.banner {
+  grid-area: banner;
+}
+
+.menu {
+  grid-area: menu;
+}
+
+.noi-dung {
+  grid-area: main;
+}
+
+.quang-cao {
+  grid-area: qc;
 }
