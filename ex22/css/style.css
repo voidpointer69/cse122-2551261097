@@ -114,3 +114,11 @@ h2 {
 code {
   font-family: monospace;
 }
+
+.chan-trang {
+  font-size: 12px;
+}
+
+.chan-trang p {
+  margin: 0;
+}
