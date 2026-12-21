@@ -146,3 +146,24 @@ h1 {
   border-color: var(--mau-xanh);
   color: var(--mau-trang);
 }
+
+#hu-gray:checked ~ .khung-anh img {
+  filter: grayscale(1);
+}
+
+#hu-xray:checked ~ .khung-anh img {
+  filter: grayscale(1) invert(1);
+}
+
+#hu-invert:checked ~ .khung-anh img {
+  filter: invert(1);
+}
+
+#hu-blur:checked ~ .khung-anh img {
+  filter: blur(4px);
+}
+
+#hu-alpha:checked ~ .khung-anh img {
+  opacity: 0.5;
+}
+
