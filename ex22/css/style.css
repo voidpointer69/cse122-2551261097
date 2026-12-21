@@ -35,7 +35,6 @@ body {
   min-height: 100dvh;
   background-color: var(--nen);
   color: var(--chu);
-  font-family: sans-serif;
 }
 
 .thanh-dau,
@@ -90,4 +89,28 @@ body.toi .cong-gat {
 
 body.toi .chot {
   transform: translateX(32px);
+}
+
+.the {
+  margin-bottom: 14px;
+  padding: 14px 18px;
+  background-color: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 8px;
+}
+
+h2 {
+  margin: 0 0 6px;
+  color: var(--nhan);
+  font-size: 15px;
+}
+
+.the p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+code {
+  font-family: monospace;
 }
