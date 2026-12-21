@@ -40,7 +40,6 @@ body {
   min-height: 100dvh;
   background-color: var(--color-page);
   color: var(--color-text);
-  font-family: sans-serif;
 }
 
 .khung {
@@ -78,4 +77,15 @@ h1 {
   align-items: stretch;
   gap: 20px;
   padding-top: 12px;
+}
+
+.plan {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 20px;
+  background-color: var(--color-card);
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  text-align: center;
 }
