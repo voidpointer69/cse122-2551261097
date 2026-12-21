@@ -197,7 +197,7 @@ cse122-2551261097/
 │   ├── .gitignore
 │   ├── index.html
 │   └── images/
-│       └── Rose.gif
+│       └── hoahong.gif
 ├── ex21/
 │   ├── .gitignore
 ├── ex22/
