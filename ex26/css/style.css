@@ -13,3 +13,8 @@ body {
 main.container {
   flex: 1;
 }
+
+.club-card {
+  width: 100%;
+  max-width: var(--club-card-width);
+}
