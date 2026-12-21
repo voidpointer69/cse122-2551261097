@@ -156,3 +156,10 @@ h2 {
   outline: 3px solid var(--color-accent-border);
   outline-offset: 2px;
 }
+
+.plan.hot {
+  margin-bottom: var(--lift-hot);
+  border-color: var(--color-accent-border);
+  box-shadow: var(--shadow-hot);
+  transform: translateY(var(--lift-hot));
+}
