@@ -30,8 +30,7 @@ body {
 }
 
 .dau-trang,
-main,
-.chan-trang {
+main{
   width: 100%;
   max-width: var(--rong-bai);
 }
@@ -90,4 +89,26 @@ h1 {
 
 .o-anh:hover img {
   transform: scale(1.12);
+}
+
+@media (max-width: 900px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img {
+    transition: none;
+  }
 }
