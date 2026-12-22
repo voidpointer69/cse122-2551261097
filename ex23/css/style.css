@@ -51,6 +51,7 @@ h1 {
   font-size: 13px;
 }
 
+
 .luoi-anh {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -81,4 +82,12 @@ h1 {
   background-image: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
   color: var(--mau-trang);
   font-size: 12px;
+}
+
+.o-anh img {
+  transition: transform var(--thoi-gian) ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
 }
