@@ -90,7 +90,7 @@ Cấu trúc một thẻ gói:
 
 1. **Nút thẳng hàng ở đáy và `translateY(-10px)`:** đề yêu cầu ba thẻ cao bằng nhau với nút thẳng hàng ở đáy, nhưng cũng yêu cầu nhấc gói Pro lên 10px. Nếu chỉ dịch thẻ lên thì nút của gói Pro cao hơn hai nút còn lại 10px. Cách xử lý: giữ `transform: translateY(-10px)` và thêm `margin-bottom: -10px` cho `.plan.hot`. Đánh đổi: thẻ Pro cao hơn hai thẻ còn lại 10px ở phía trên, đáy thẻ và nút vẫn thẳng hàng.
 2. **Đề được cập nhật ngày 10/12/2026:** nội dung gói Pro đổi từ "Bootstrap 5" thành "Bootstrap 6", bài nộp trước ngày đó chấm theo đề cũ. Bài này làm sau ngày đó nên dùng "Bootstrap 6". Chữ này chỉ là nội dung quyền lợi, trang không nạp Bootstrap.
-3. **Tên bảng giá:** tiêu đề đề bài ghi "Bảng giá dịch vụ", còn nội dung trang và ảnh mẫu ghi "Bảng giá khoá học". Trang dùng "Bảng giá khoá học" cho `h1`, còn chân trang giữ đúng tiêu đề của đề.
+3. **Tên bảng giá:** tiêu đề đề bài ghi "Bảng giá dịch vụ", còn nội dung trang và ảnh mẫu ghi "Bảng giá khoá học". Trang dùng "Bảng giá khoá học" cho `h1`.
 4. **"Bảng" nhưng là lưới thẻ:** đề gọi là Pricing Table nhưng yêu cầu lưới thẻ `repeat(3, 1fr)`, không phải bảng dữ liệu. Trang không dùng `<table>` nên không có `caption`. Thay vào đó vùng chứa các gói là `<section>` có `aria-label`.
 5. **Hiệu ứng chuyển động:** dòng mô tả của trang nhắc "hiệu ứng chuyển động" nhưng đề không nói cụ thể. Trang nâng thẻ lên 4px khi rê chuột bằng `transition`, và tắt hiệu ứng khi người dùng bật giảm chuyển động.
 6. **Không yêu cầu JavaScript:** đề chỉ nêu hai tệp `index.html` và `css/style.css`, nên không tạo `js/script.js`.
