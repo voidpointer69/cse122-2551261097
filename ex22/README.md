@@ -22,6 +22,10 @@ Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HT
 - `css/style.css`: bảng biến màu và kiểu trình bày.
 - `js/script.js`: xử lý nút gạt.
 
+## Ảnh chụp
+
+![Giao diện trang](images/Screenshot.png)
+
 ## Tác giả và liên hệ
 
 Repository: [voidpointer69/cse122-2551261097](https://github.com/voidpointer69/cse122-2551261097.git)
