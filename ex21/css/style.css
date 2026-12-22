@@ -83,3 +83,27 @@ h1 {
   margin: 0;
   font-size: 20px;
 }
+
+.menu {
+  background-image: linear-gradient(to bottom, var(--mau-do), var(--mau-do-dam));
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--mau-trang);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  background-color: rgba(255, 255, 255, 0.18);
+}
