@@ -177,6 +177,7 @@ h2 {
   transform: translateY(calc(var(--lift-hot) + var(--lift-hover)));
 }
 
+
 @media (max-width: 768px) {
   .khung {
     padding: 20px 16px;
@@ -193,5 +194,25 @@ h2 {
 
   .plan.hot:hover {
     transform: translateY(var(--lift-hover));
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #0b1020;
+    --color-panel-start: #1e1b4b;
+    --color-panel-end: #0f172a;
+    --color-panel-border: #312e81;
+    --color-card: #1e293b;
+    --color-text: #e2e8f0;
+    --color-muted: #94a3b8;
+    --color-border: #334155;
+    --color-accent-border: #818cf8;
+    --color-badge-bg: #312e81;
+    --color-badge-text: #c7d2fe;
+    --color-soft-button-bg: #334155;
+    --color-soft-button-text: #e2e8f0;
+    --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-hot: 0 14px 30px rgba(99, 102, 241, 0.35);
   }
 }
