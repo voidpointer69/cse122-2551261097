@@ -200,24 +200,82 @@ cse122-2551261097/
 │       └── hoahong.gif
 ├── ex21/
 │   ├── .gitignore
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── LogoTT.gif
+│       ├── Nen_banner.jpg
+│       ├── Qcao01.gif
+│       └── Qcao02.gif
 ├── ex22/
 │   ├── .gitignore
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
 ├── ex23/
 │   ├── .gitignore
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 ├── ex24/
 │   ├── .gitignore
+│   ├── index.html
+│   └── css/
+│       └── style.css
 ├── ex25/
 │   ├── .gitignore
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       └── 4-fansipan.jpg
 ├── ex26/
 │   ├── .gitignore
+│   ├── index.html
+│   └── css/
+│       └── style.css
 ├── ex27/
 │   ├── .gitignore
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 2-son-doong.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 ├── ex28/
 │   ├── .gitignore
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       └── 3-thac-ban-gioc.jpg
 ├── ex29/
 │   ├── .gitignore
-├── note.md
-├── prompts.md
+│   ├── index.html
+│   └── css/
+│       └── style.css
+├── ex30/
+│   ├── .gitignore
+│   ├── index.html
+│   └── css/
+│       └── style.css
 └── README.md
 ```
 
