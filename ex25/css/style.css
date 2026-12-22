@@ -21,3 +21,9 @@ main.container {
   height: var(--card-img-height);
   object-fit: cover;
 }
+
+@media (width < 768px) {
+  .hero {
+    text-align: center;
+  }
+}
