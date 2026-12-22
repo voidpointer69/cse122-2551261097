@@ -176,3 +176,22 @@ h2 {
 .plan.hot:hover {
   transform: translateY(calc(var(--lift-hot) + var(--lift-hover)));
 }
+
+@media (max-width: 768px) {
+  .khung {
+    padding: 20px 16px;
+  }
+
+  .bang-gia {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot {
+    margin-bottom: 0;
+    transform: none;
+  }
+
+  .plan.hot:hover {
+    transform: translateY(var(--lift-hover));
+  }
+}
