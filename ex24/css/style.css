@@ -216,3 +216,9 @@ h2 {
     --shadow-hot: 0 14px 30px rgba(99, 102, 241, 0.35);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .plan {
+    transition: none;
+  }
+}
