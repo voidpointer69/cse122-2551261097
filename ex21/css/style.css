@@ -163,15 +163,6 @@ h2 {
   height: auto;
 }
 
-.chan-trang {
-  color: var(--mau-phu);
-  font-size: 13px;
-  text-align: center;
-}
-
-.chan-trang p {
-  margin: 0;
-}
 
 @media (max-width: 720px) {
   .bo-cuc {
