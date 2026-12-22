@@ -136,10 +136,6 @@ h2,
 }
 
 @media (max-width: 480px) {
-  h1 {
-    font-size: 18px;
-  }
-
   .the {
     padding: 12px;
   }
