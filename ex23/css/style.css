@@ -52,3 +52,23 @@ h1 {
   font-size: 13px;
 }
 
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--khoang-cach);
+}
+
+.o-anh {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--bo-goc);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.15);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: var(--cao-anh);
+  object-fit: cover;
+}
