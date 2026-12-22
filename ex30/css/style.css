@@ -12,3 +12,7 @@ body {
 .sidebar {
   width: var(--sidebar-width);
 }
+
+.progress {
+  height: var(--progress-height);
+}
