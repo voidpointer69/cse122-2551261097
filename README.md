@@ -219,6 +219,7 @@ cse122-2551261097/
 │       └── script.js
 ├── ex23/
 │   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
@@ -228,12 +229,17 @@ cse122-2551261097/
 │       ├── 3-thac-ban-gioc.jpg
 │       ├── 4-fansipan.jpg
 │       ├── 5-mekong.jpg
-│       └── 6-phong-nha.jpg
+│       ├── 6-phong-nha.jpg
+│       └── Screenshot.png
 ├── ex24/
 │   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
-│   └── css/
-│       └── style.css
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── demo-dark.png
+│       └── demo.png
 ├── ex25/
 │   ├── .gitignore
 │   ├── index.html
