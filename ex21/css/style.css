@@ -107,3 +107,68 @@ h1 {
 .menu a:focus-visible {
   background-color: rgba(255, 255, 255, 0.18);
 }
+
+.noi-dung {
+  padding: 18px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  color: var(--mau-do);
+  font-size: 22px;
+}
+
+.thanh-chu-de {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin: 0 0 18px;
+  padding: 10px 24px;
+  background-color: var(--mau-vang);
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.the-noi-dung {
+  padding: 16px 20px;
+  border: 1px solid var(--mau-vien);
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.the-noi-dung p {
+  margin: 0 0 14px;
+}
+
+.the-noi-dung .can-giua {
+  margin-bottom: 0;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.quang-cao {
+  padding: 18px 12px;
+}
+
+.o-qc {
+  margin-bottom: 8px;
+  border: 1px solid var(--mau-vien);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.o-qc img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.chan-trang {
+  color: var(--mau-phu);
+  font-size: 13px;
+  text-align: center;
+}
+
+.chan-trang p {
+  margin: 0;
+}
