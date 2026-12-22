@@ -1,0 +1,37 @@
+:root {
+  --mau-nen: #f4f7fb;
+  --mau-chu: #1e293b;
+  --mau-phu: #64748b;
+  --mau-trang: #ffffff;
+  --rong-bai: 960px;
+  --cao-anh: 180px;
+  --khoang-cach: 14px;
+  --bo-goc: 12px;
+  --thoi-gian: 0.4s;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 0;
+  padding: 24px 16px;
+  min-height: 100dvh;
+  background-color: var(--mau-nen);
+  color: var(--mau-chu);
+}
+
+.dau-trang,
+main,
+.chan-trang {
+  width: 100%;
+  max-width: var(--rong-bai);
+}
