@@ -25,3 +25,8 @@ main.container {
   height: var(--slide-height);
   object-fit: cover;
 }
+
+.slide-note {
+  width: max-content;
+  max-width: 90%;
+}
