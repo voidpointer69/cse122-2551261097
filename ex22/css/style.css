@@ -122,3 +122,15 @@ code {
 .chan-trang p {
   margin: 0;
 }
+
+body,
+.the,
+h2,
+.cong-gat,
+.chot {
+  transition:
+    background-color var(--thoi-gian) ease,
+    color var(--thoi-gian) ease,
+    border-color var(--thoi-gian) ease,
+    transform var(--thoi-gian) ease;
+}
