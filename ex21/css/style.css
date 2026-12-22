@@ -172,3 +172,30 @@ h2 {
 .chan-trang p {
   margin: 0;
 }
+
+@media (max-width: 720px) {
+  .bo-cuc {
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    min-height: 0;
+  }
+
+  .quang-cao {
+    display: flex;
+    gap: 12px;
+  }
+
+  .o-qc {
+    flex: 1;
+    margin-bottom: 0;
+  }
+
+  h1 {
+    font-size: 17px;
+  }
+}
