@@ -27,6 +27,7 @@ body {
   min-height: 100dvh;
   background-color: var(--mau-nen);
   color: var(--mau-chu);
+  font-family: sans-serif;
 }
 
 .dau-trang,
@@ -35,3 +36,19 @@ main,
   width: 100%;
   max-width: var(--rong-bai);
 }
+
+.dau-trang {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+}
+
+.dau-trang p {
+  margin: 0;
+  color: var(--mau-phu);
+  font-size: 13px;
+}
+
