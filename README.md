@@ -11,8 +11,6 @@
 cse122-2551261097/
 ├── .gitignore
 ├── README.md
-├── note.md
-├── prompts.md
 ├── ex01/
 │   ├── .gitignore
 │   ├── README.md
@@ -215,8 +213,10 @@ cse122-2551261097/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── Screenshot.png
 ├── ex23/
 │   ├── .gitignore
 │   ├── README.md
