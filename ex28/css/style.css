@@ -20,3 +20,8 @@ main.container {
 main.container {
   flex: 1;
 }
+
+.carousel-item img {
+  height: var(--slide-height);
+  object-fit: cover;
+}
