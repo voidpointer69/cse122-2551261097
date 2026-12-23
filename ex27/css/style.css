@@ -21,3 +21,13 @@ main.container {
   height: var(--card-img-height);
   object-fit: cover;
 }
+
+@media (width < 576px) {
+  :root {
+    --page-space: 1rem;
+  }
+
+  main.container {
+    padding-inline: var(--page-space);
+  }
+}
