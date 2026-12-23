@@ -242,41 +242,61 @@ cse122-2551261097/
 │       └── demo.png
 ├── ex25/
 │   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
+│   ├── js/
+│   │   └── script.js
 │   └── images/
 │       ├── 1-vinh-ha-long.jpg
 │       ├── 3-thac-ban-gioc.jpg
-│       └── 4-fansipan.jpg
+│       ├── 4-fansipan.jpg
+│       └── screenshot.png
 ├── ex26/
 │   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
-│   └── css/
-│       └── style.css
-├── ex27/
-│   ├── .gitignore
-│   ├── index.html
+│   ├── js/
+│   │   └── script.js
 │   ├── css/
 │   │   └── style.css
 │   └── images/
+│       └── screenshot.png
+├── ex27/
+│   ├── .gitignore
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
 │       ├── 2-son-doong.jpg
 │       ├── 5-mekong.jpg
-│       └── 6-phong-nha.jpg
+│       ├── 6-phong-nha.jpg
+│       └── screenshot.png
 ├── ex28/
 │   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       ├── 1-vinh-ha-long.jpg
 │       ├── 2-son-doong.jpg
-│       └── 3-thac-ban-gioc.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       └── screenshot.png
 ├── ex29/
 │   ├── .gitignore
+│   ├── README.md
 │   ├── index.html
-│   └── css/
-│       └── style.css
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── screenshot.png
 ├── ex30/
 │   ├── .gitignore
 │   ├── index.html
