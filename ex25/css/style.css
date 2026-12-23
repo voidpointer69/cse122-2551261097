@@ -27,3 +27,18 @@ main.container {
     text-align: center;
   }
 }
+
+.card {
+  transition: translate var(--motion-time);
+}
+
+.card:hover,
+.card:focus-within {
+  translate: 0 var(--card-lift);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
