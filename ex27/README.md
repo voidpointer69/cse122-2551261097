@@ -21,7 +21,7 @@ Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HT
 - `index.html`: cấu trúc trang.
 - `css/style.css`: kiểu trình bày trang.
 - `js/script.js`: tương tác trang 
-- `images/`: Các anh danh lam thắng cảnh cùng ảnh preview UI
+- `images/`: Các ảnh danh lam thắng cảnh cùng ảnh preview UI
 
 ## Nhúng Bootstrap
 
