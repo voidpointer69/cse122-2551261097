@@ -31,4 +31,10 @@ const handleSubmit = (event) => {
 if (form && result && fullName) {
   fullName.addEventListener('input', checkName);
   form.addEventListener('submit', handleSubmit);
+  form.addEventListener('reset', () => {
+    fullName.setCustomValidity('');
+    form.classList.remove('was-validated');
+    hideResult();
+  });
+  form.addEventListener('input', hideResult);
 }
