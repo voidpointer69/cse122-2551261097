@@ -300,8 +300,12 @@ cse122-2551261097/
 ├── ex30/
 │   ├── .gitignore
 │   ├── index.html
-│   └── css/
-│       └── style.css
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── screenshot.png
 └── README.md
 ```
 
