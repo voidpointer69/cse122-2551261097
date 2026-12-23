@@ -11,22 +11,31 @@ Bootstrap 6.0.0-alpha.2 qua CDN, tệp JS nạp dạng module.
 - `ex26/js/script.js`
 - `ex26/README.md`
 
-## Chạy bài
+## Cài đặt
 
-```bash
-cd ex26
-python3 -m http.server 8000
-```
+Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HTML thuận tiện và tự động tải lại khi chỉnh sửa:
 
-Mở http://localhost:8000. Nếu có Node.js, có thể dùng `npx serve .` thay cho Python.
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: _Ritwick Dey_) từ mục Extensions (`Ctrl + Shift + X`).
+
+## Cách sử dụng
+
+- **Chạy bằng Live Server (khuyên dùng):** Mở file `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào `index.html` chọn **Open with Live Server**.
+- **Mở trực tiếp:** Mở file `index.html` bằng trình duyệt để xem nội dung bài tập. CSS nằm trong `css/style.css`.
 
 ## Nhúng Bootstrap
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
-<link rel="stylesheet" href="css/style.css">
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+/>
+<link rel="stylesheet" href="css/style.css" />
 ...
-<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+<script
+  type="module"
+  src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+></script>
 ```
 
 ## Đoạn mã tiêu biểu
@@ -43,14 +52,18 @@ const handleSubmit = (event) => {
   }
 
   const data = new FormData(form);
-  const skills = data.getAll('kn').join(', ');
-  result.textContent = `Đăng ký thành công: ${data.get('hoTen').trim()} | Kỹ năng: ${skills}`;
-  result.classList.remove('d-none');
+  const skills = data.getAll("kn").join(", ");
+  result.textContent = `Đăng ký thành công: ${data.get("hoTen").trim()} | Kỹ năng: ${skills}`;
+  result.classList.remove("d-none");
 };
 ```
 
 ```html
-<div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert"></div>
+<div
+  id="ketQua"
+  class="alert theme-success mt-5 mb-0 d-none"
+  role="alert"
+></div>
 ```
 
 ## Kiểm tra nhanh
@@ -86,4 +99,4 @@ done
 
 ## Ảnh chụp
 
-![Giao diện trang ở màn hình 1280px](screenshot.png)
+![Preview giao diện trang](images/screenshot.png)
