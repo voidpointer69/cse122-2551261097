@@ -9,3 +9,26 @@ const hideResult = () => {
 const checkName = () => {
   fullName.setCustomValidity(fullName.value.trim() ? '' : 'Vui lòng nhập họ và tên');
 };
+
+const handleSubmit = (event) => {
+  event.preventDefault();
+  checkName();
+
+  if (!form.checkValidity()) {
+    hideResult();
+    form.reportValidity();
+    return;
+  }
+
+  const data = new FormData(form);
+  const [name, studentId, className] = ['hoTen', 'maSv', 'lop'].map((key) => data.get(key).trim());
+  const skills = data.getAll('kn').map((skill) => skill.trim()).join(', ');
+
+  result.textContent = `Đăng ký thành công: ${name} (${studentId} - ${className}) | Kỹ năng: ${skills || 'Chưa chọn'}`;
+  result.classList.remove('d-none');
+};
+
+if (form && result && fullName) {
+  fullName.addEventListener('input', checkName);
+  form.addEventListener('submit', handleSubmit);
+}
