@@ -1,4 +1,5 @@
 const pageLinks = [...document.querySelectorAll('.page-link[data-page]')];
+const stepLinks = [...document.querySelectorAll('.page-link[data-step]')];
 
 const getCurrentPage = () => pageLinks.findIndex((link) => link.hasAttribute('aria-current')) + 1;
 
@@ -12,9 +13,23 @@ const showPage = (page) => {
     else link.removeAttribute('aria-current');
     return link;
   });
+
+  stepLinks.map((link) => {
+    const target = page + Number(link.dataset.step);
+    const isDisabled = target < 1 || target > pageLinks.length;
+    link.closest('.page-item').classList.toggle('disabled', isDisabled);
+    link.setAttribute('aria-disabled', String(isDisabled));
+    link.tabIndex = isDisabled ? -1 : 0;
+    return link;
+  });
 };
 
 pageLinks.map((link) => link.addEventListener('click', (event) => {
   event.preventDefault();
   showPage(Number(link.dataset.page));
+}));
+
+stepLinks.map((link) => link.addEventListener('click', (event) => {
+  event.preventDefault();
+  showPage(getCurrentPage() + Number(link.dataset.step));
 }));
