@@ -30,3 +30,9 @@ main.container {
   width: max-content;
   max-width: 90%;
 }
+
+@media (width < 576px) {
+  .slide-note.px-7 {
+    padding-inline: 1rem !important;
+  }
+}
