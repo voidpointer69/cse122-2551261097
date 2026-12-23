@@ -1,4 +1,4 @@
-# Bài tập HTML và CSS - Bài 21: Bố cục cổng thông tin 4 vùng bằng CSS Grid Areas
+# Bài tập HTML và CSS - Bài 29: Bố cục cổng thông tin 4 vùng bằng CSS Grid Areas
 
 ## Mô tả
 
@@ -24,7 +24,8 @@ Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HT
 
 - `index.html`: cấu trúc trang.
 - `css/style.css`: kiểu trình bày và bản đồ vùng lưới.
-- `images/`: logo, nền banner và 2 ảnh quảng cáo.
+- `js/scritp.js`: Tương tác và đổi giao diện
+- `images/`: screenshot.png.
 
 ## Nhúng Bootstrap
 
@@ -150,6 +151,8 @@ body {
   }
 }
 ```
+> [!NOTE]
+> Vì nhập Bootstrap qua CDN nên cách duy nhất để đè được padding Bootstrap là !important 
 
 ## Tác giả và liên hệ
 
