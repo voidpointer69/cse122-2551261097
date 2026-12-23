@@ -16,3 +16,17 @@ body {
 .progress {
   height: var(--progress-height);
 }
+
+@media (width < 768px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .row.min-vh-100 {
+    align-content: flex-start;
+  }
+
+  main.col {
+    flex-basis: 100%;
+  }
+}
