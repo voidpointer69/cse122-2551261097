@@ -21,6 +21,7 @@ Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HT
 - `ex30/index.html`
 - `ex30/css/style.css`
 - `ex30/js/script.js`
+- `ex30/images/screenshot.png`
 - `ex30/README.md`
 
 ## Nhúng Bootstrap
@@ -62,37 +63,10 @@ bars.map((bar) =>
 );
 ```
 
-## Kiểm tra nhanh
-
-```bash
-node --check ex30/js/script.js
-```
-
-## Quy trình commit
-
-Message theo chuẩn Conventional Commits, ví dụ:
-
-```bash
-git init
-git add index.html
-git commit -m "feat: ex30/tạo khung html cơ bản"
-git add css/style.css index.html
-git commit -m "style: ex30/khai báo css variables và liên kết stylesheet"
-git log --oneline
-```
-
-Dựng lại toàn bộ lịch sử từ các thư mục commit `1` đến `28`:
-
-```bash
-mkdir ex30 && cd ex30 && git init
-for n in $(seq 1 28); do
-  cp -r ../commits/$n/. .
-  rm message.txt
-  git add -A
-  git commit -F ../commits/$n/message.txt
-done
-```
-
 ## Ảnh chụp
 
 ![Giao diện trang ở màn hình 1280px](images/screenshot.png)
+
+## Tác giả và liên hệ
+
+Repository: [voidpointer69/cse122-2551261097](https://github.com/voidpointer69/cse122-2551261097.git)
