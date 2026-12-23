@@ -18,3 +18,15 @@ main.container {
   width: 100%;
   max-width: var(--club-card-width);
 }
+
+@media (width < 768px) {
+  .form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .form-actions .btn-solid {
+    margin: 0;
+  }
+}
