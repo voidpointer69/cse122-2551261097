@@ -1,8 +1,10 @@
-# Bài tập HTML và CSS - Bài 29: Bố cục cổng thông tin 4 vùng bằng CSS Grid Areas
+# Bài 29: Bảng dữ liệu sinh viên & Phân trang
 
-## Mô tả
+## Mô tả:
 
-Trang "Bảng kết quả học tập" dùng Bootstrap 6.0.0-alpha.2 qua CDN: bảng sinh viên có `caption`, dòng xen kẽ màu và đổi màu khi rê chuột, huy hiệu trạng thái, bọc trong `.table-responsive` để cuộn ngang trên điện thoại. Thanh phân trang đổi trang đang chọn bằng JavaScript, nút Trước và Sau tự khóa ở trang đầu và trang cuối. Năm ở footer tự cập nhật.
+Bảng kết quả học tập có caption, huy hiệu trạng thái và phân trang chuyển trang bằng JavaScript.
+
+Bootstrap 6.0.0-alpha.2 qua CDN, tệp JS nạp dạng module.
 
 ## Ảnh demo
 
@@ -24,7 +26,7 @@ Không cần cài đặt thêm thư viện hay công cụ build. Để chạy HT
 
 - `index.html`: cấu trúc trang.
 - `css/style.css`: kiểu trình bày và bản đồ vùng lưới.
-- `js/scritp.js`: Tương tác và đổi giao diện
+- `js/script.js`: Tương tác và đổi giao diện
 - `images/`: screenshot.png.
 
 ## Nhúng Bootstrap
