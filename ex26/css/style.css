@@ -30,3 +30,9 @@ main.container {
     margin: 0;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  select.form-control {
+    background-image: var(--bs-control-select-bg-dark);
+  }
+}
