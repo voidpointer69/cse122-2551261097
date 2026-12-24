@@ -63,6 +63,10 @@ bars.map((bar) =>
 );
 ```
 
+## Mâu thuẫn, điểm khó hiểu của đề và cách xử lý
+
+Các bài tập được yêu cầu phải làm chuẩn ngữ nghĩa của HTML mà đề bài bài này lại yêu cầu nhảy cấp tiêu đề dùng h5 và h3 cho "Tiến độ chương" và tiêu đề chính. Bài làm này chọn xử lý bằng cách dùng h1 và h2 cho chúng và dùng .h3 và .h5 của Bootstrap để style vẫn giống ảnh minh hoạ của đề bài
+
 ## Ảnh chụp
 
 ![Giao diện trang ở màn hình 1280px](images/screenshot.png)
