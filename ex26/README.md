@@ -10,6 +10,7 @@ Bootstrap 6.0.0-alpha.2 qua CDN, tệp JS nạp dạng module.
 - `ex26/css/style.css`
 - `ex26/js/script.js`
 - `ex26/README.md`
+- `ex26/images`
 
 ## Cài đặt
 
@@ -66,37 +67,10 @@ const handleSubmit = (event) => {
 ></div>
 ```
 
-## Kiểm tra nhanh
-
-```bash
-node --check ex26/js/script.js
-```
-
-## Quy trình commit
-
-Message theo chuẩn Conventional Commits, ví dụ:
-
-```bash
-git init
-git add index.html
-git commit -m "feat: ex26/tạo khung html cơ bản"
-git add css/style.css index.html
-git commit -m "style: ex26/khai báo css variables và liên kết stylesheet"
-git log --oneline
-```
-
-Dựng lại toàn bộ lịch sử từ các thư mục commit `1` đến `26`:
-
-```bash
-mkdir ex26 && cd ex26 && git init
-for n in $(seq 1 26); do
-  cp -r ../commits/$n/. .
-  rm message.txt
-  git add -A
-  git commit -F ../commits/$n/message.txt
-done
-```
-
 ## Ảnh chụp
 
 ![Preview giao diện trang](images/screenshot.png)
+
+## Tác giả và liên hệ
+
+Repository: [voidpointer69/cse122-2551261097](https://github.com/voidpointer69/cse122-2551261097.git)
