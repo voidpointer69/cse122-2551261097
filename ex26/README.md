@@ -53,9 +53,11 @@ const handleSubmit = (event) => {
   }
 
   const data = new FormData(form);
-  const skills = data.getAll("kn").join(", ");
-  result.textContent = `Đăng ký thành công: ${data.get("hoTen").trim()} | Kỹ năng: ${skills}`;
-  result.classList.remove("d-none");
+  const [name, studentId, className] = ['hoTen', 'maSv', 'lop'].map((key) => data.get(key).trim());
+  const skills = data.getAll('kn').map((skill) => skill.trim()).join(', ');
+
+  result.textContent = `Đăng ký thành công: ${name} (${studentId} - ${className}) | Kỹ năng: ${skills || 'Chưa chọn'}`;
+  result.classList.remove('d-none');
 };
 ```
 
